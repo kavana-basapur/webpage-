@@ -48,10 +48,10 @@ export const DEFAULT_PORTFOLIO: PortfolioData = {
   projects: [
     {
       id: 'proj-1',
-      title: 'Academic Project Title',
-      tools: 'Python · HTML · CSS · SQL',
+      title: 'Personal Multi-Page Resume & Bio-data Website',
+      tools: 'HTML5 · CSS3 · JavaScript · GitHub Pages',
       description:
-        'Add a brief summary of your project goal, the technologies you used, your role, and the final outcome or key takeaway.',
+        'Designed and deployed a responsive multi-page portfolio featuring Home, Resume, Bio-data, and Contact pages with print-ready PDF styling and accessible HTML semantics.',
       link: '',
     },
   ],
